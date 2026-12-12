@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Chaosblade98
-- 👀 I’m interested in ... Building small-scale Rougelite games
-- 🌱 I’m currently learning ... C++ for said games
+- 👀 I’m interested in ... Building stuff that I like
+- 🌱 I’m currently learning ... More Python
 - 💞️ I’m looking to collaborate on ... Really anything, shoot me a message :) 
 - 📫 How to reach me ... My instagram is the best way Mason.W.right
 
